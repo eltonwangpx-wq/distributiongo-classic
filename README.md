@@ -2,6 +2,8 @@
 
 Windows 原生安裝版／Native Windows installer.
 
+目前版本／Current release: [2.3.0](https://github.com/eltonwangpx-wq/distributiongo-classic/releases/tag/v2.3.0).
+
 - [最新正式安裝檔 / Latest Setup](https://github.com/eltonwangpx-wq/distributiongo-classic/releases/latest/download/DistributionGo-Classic-Setup.exe)
 - [版本與 SHA-256 / Releases and checksums](https://github.com/eltonwangpx-wq/distributiongo-classic/releases)
 - [九語安裝說明 / Installation guide](docs/INSTALL.md)
@@ -38,4 +40,6 @@ The installer includes upstream license texts in `installer/notices`. Releases a
 
 ## Validation scope
 
-Settings maintenance, upgrade, uninstall retaining data, reattachment and same-host backup/restore are covered by the release acceptance. Existing language and role evidence is retained. Remaining two-machine DB/Web, external Odoo and cross-computer CA acceptance are deferred; they are not represented as passed.
+Version 2.3.0 passed 35 clean Windows VM offline-install checks and 15 installed-feature checks, including certificate-verified HTTPS product-image upload, the WMS receiving/transfer/adjustment/count chain, seven analytics sections, Excel export, numbering and CA-bearing pairing invites. The exact installer SHA-256 and source revisions are listed on the release page.
+
+Not revalidated for 2.3.0: an actual 2.2.0-to-2.3.0 EXE upgrade with retained data, database-only/Web-only split deployment, real App synchronization and physical label printing. Earlier release evidence remains historical; it does not establish these scenarios for the 2.3.0 EXE.
